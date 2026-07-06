@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Vikha ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="stars"></div>
+<div id="hearts"></div>
+
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- LOADING -->
+
+<section id="loading" class="page active">
+
+<div class="loader-box">
+
+<h1>Preparing Your Surprise...</h1>
+
+<p>Please wait ❤️</p>
+
+<div class="loading-bar">
+
+<div class="loading-fill"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PAGE 1 -->
+
+<section id="page1" class="page">
+
+<div class="glass">
+
+<h2>Happy Birthday</h2>
+
+<h1>Vikha Julian Febriyanti ❤️</h1>
+
+<p>
+
+Hari ini bukan sekadar hari ulang tahunmu.
+
+Hari ini adalah hari dimana dunia kembali mengingat bahwa seseorang yang sangat spesial telah lahir.
+
+Terima kasih sudah menjadi bagian dari hidupku.
+
+</p>
+
+<button onclick="nextPage(2)">
+
+Mulai Perjalanan ❤️
+
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 2 -->
+
+<section id="page2" class="page">
+
+<div class="glass">
+
+<h2>Sweet Sixteen</h2>
+
+<h1>16 Tahun 🎂</h1>
+
+<p>
+
+Selamat ulang tahun yaa cantik.
+
+Semoga di umur yang ke-16 ini semua doa dan harapanmu satu per satu menjadi kenyataan.
+
+Semoga kamu selalu sehat.
+
+Selalu bahagia.
+
+Selalu dikelilingi orang-orang baik.
+
+Dan semoga senyummu tidak pernah hilang.
+
+</p>
+
+<button onclick="nextPage(3)">
+
+Lanjut ❤️
+
+</button>
+
+</div>
+
+</section>
+<!-- PAGE 3 -->
+
+<section id="page3" class="page">
+
+<div class="glass">
+
+<h2>Our Story ❤️</h2>
+
+<h1>Since 25 October 2024</h1>
+
+<p>
+
+Sejak tanggal itu...
+
+Aku menemukan seseorang yang berhasil membuat hari-hariku menjadi lebih berwarna.
+
+Terima kasih sudah bertahan sejauh ini.
+
+</p>
+
+<div class="counter">
+
+<div class="time-box">
+<h3 id="days">0</h3>
+<span>Hari</span>
+</div>
+
+<div class="time-box">
+<h3 id="hours">0</h3>
+<span>Jam</span>
+</div>
+
+<div class="time-box">
+<h3 id="minutes">0</h3>
+<span>Menit</span>
+</div>
+
+<div class="time-box">
+<h3 id="seconds">0</h3>
+<span>Detik</span>
+</div>
+
+</div>
+
+<button onclick="nextPage(4)">
+
+Lihat Kenangan 📸
+
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 4 -->
+
+<section id="page4" class="page">
+
+<div class="glass">
+
+<h2>Beautiful Memories</h2>
+
+<h1>Gallery ❤️</h1>
+
+<div class="gallery">
+
+<img src="images/vikha1.jpg" class="slide activeSlide">
+
+<img src="images/vikha2.jpg" class="slide">
+
+<img src="images/vikha3.jpg" class="slide">
+
+<img src="images/vikha4.jpg" class="slide">
+
+</div>
+
+<p>
+
+Aku selalu percaya...
+
+Senyummu adalah salah satu hal terindah yang pernah aku lihat.
+
+Semoga senyum itu selalu ada di setiap harimu.
+
+❤️
+
+</p>
+
+<button onclick="nextPage(5)">
+
+Masih Ada Lagi ✨
+
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 5 -->
+
+<section id="page5" class="page">
+
+<div class="glass">
+
+<h2>Little Memories 🎮</h2>
+
+<h1>Our Roblox Story</h1>
+
+<div class="gallery">
+
+<img src="images/memory1.png" class="memory">
+
+<img src="images/memory2.png" class="memory">
+
+</div>
+
+<p>
+
+Mungkin bagi orang lain itu hanya sebuah game.
+
+Tapi buat aku...
+
+Setiap momen kecil bersama kamu selalu berhasil menjadi kenangan yang berharga.
+
+Terima kasih sudah membuat dunia kecilku terasa jauh lebih menyenangkan.
+
+❤️
+
+</p>
+
+<button onclick="nextPage(6)">
+
+Satu Hal Lagi ❤️
+
+</button>
+
+</div>
+
+</section>
+<!-- PAGE 6 -->
+
+<section id="page6" class="page">
+
+<div class="glass final-photo">
+
+<h2>Our Favorite Photo ❤️</h2>
+
+<img src="images/together.jpg" class="our-photo">
+
+<p>
+
+Foto ini mungkin terlihat sederhana.
+
+Tapi setiap kali aku melihatnya,
+
+aku selalu bersyukur karena pernah dipertemukan dengan seseorang sebaik kamu.
+
+❤️
+
+</p>
+
+<button onclick="nextPage(7)">
+
+Surat Untukmu 💌
+
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 7 -->
+
+<section id="page7" class="page">
+
+<div class="glass letter-box">
+
+<h2>💌 Untuk Vikha Julian Febriyanti</h2>
+
+<div id="typingText"></div>
+
+<button onclick="nextPage(8)">
+
+Lihat Kejutan Terakhir 🎉
+
+</button>
+
+</div>
+
+</section>
+
+<!-- PAGE 8 -->
+
+<section id="page8" class="page ending">
+
+<div class="ending-box">
+
+<h1>🎂 Happy Sweet Sixteen 🎂</h1>
+
+<h2>Vikha Julian Febriyanti ❤️</h2>
+
+<h3>16 Tahun</h3>
+
+<p>
+
+Semoga di umur yang ke-16 ini,
+
+semua impianmu perlahan menjadi kenyataan.
+
+Semoga kamu selalu sehat.
+
+Selalu bahagia.
+
+Selalu kuat menghadapi apa pun.
+
+Dan semoga kamu tidak pernah kehilangan senyum indahmu.
+
+</p>
+
+<p>
+
+Terima kasih sudah hadir dalam hidupku.
+
+Terima kasih sudah menemani hari-hariku.
+
+Terima kasih sudah menjadi seseorang yang selalu berhasil membuatku tersenyum.
+
+Aku mungkin belum sempurna.
+
+Aku juga masih banyak kurangnya.
+
+Tapi satu hal yang selalu aku yakini...
+
+Aku akan selalu mendoakan yang terbaik untukmu.
+
+</p>
+
+<h2>
+
+I Love You ❤️
+
+</h2>
+
+<h3>
+
+Happy Birthday My Favorite Person
+
+</h3>
+
+<button onclick="restartWebsite()">
+
+🔄 Putar Lagi
+
+</button>
+
+</div>
+
+</section>
+
+<!-- EFFECT -->
+
+<div id="fireworks"></div>
+
+<div id="confetti"></div>
+
+<div id="flowers"></div>
+
+<div id="floatingHearts"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
